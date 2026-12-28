@@ -1,0 +1,25 @@
+ticket_id,review_change,v1_needs_review,v2_needs_review,v1_flag_source,v2_flag_source,raw_category,raw_urgency,raw_needs_review,v2_category_fallback,v2_urgency_floor,v2_floor_reason,why
+T001,kept,TRUE,TRUE,agent,agent,account_access,critical,True,,,,No change.
+T002,unflagged,FALSE,FALSE,none,none,outage,high,False,,,,No change.
+T003,unflagged,FALSE,FALSE,none,none,how_to,normal,False,,,,No change.
+T004,unflagged,FALSE,FALSE,none,none,other,normal,False,,,,No change.
+T005,unflagged,FALSE,FALSE,none,none,billing,high,False,,,,No change.
+T006,kept,TRUE,TRUE,baseline_conflict,baseline_conflict,feature_request,normal,False,,,,No change.
+T007,unflagged,FALSE,FALSE,none,none,how_to,normal,False,,,,No change.
+T008,unflagged,FALSE,FALSE,none,none,billing,normal,False,,,,No change.
+T009,unflagged,FALSE,FALSE,none,none,technical_fault,high,False,,,,No change.
+T010,kept,TRUE,TRUE,baseline_conflict,baseline_conflict+urgency_floor,data_request,normal,False,,high,deadline+compliance,Matched deadline+compliance. Raw urgency 'normal' is below high.
+T011,unflagged,FALSE,FALSE,none,none,technical_fault,normal,False,,,,No change.
+T012,unflagged,FALSE,FALSE,none,none,billing,normal,False,,,,No change.
+T013,unflagged,FALSE,FALSE,none,none,account_access,critical,False,,,,No change.
+T014,unflagged,FALSE,FALSE,none,none,other,normal,False,,,,No change.
+T015,unflagged,FALSE,FALSE,none,none,outage,high,False,,,,No change.
+T016,unflagged,FALSE,FALSE,none,none,other,normal,False,,,,No change.
+T017,kept,TRUE,TRUE,agent,agent,other,low,True,,,,No change.
+T018,unflagged,FALSE,FALSE,none,none,outage,critical,False,,,,No change.
+T019,unflagged,FALSE,FALSE,none,none,other,normal,False,,,,No change.
+T020,unflagged,FALSE,FALSE,none,none,data_request,normal,False,,,,No change.
+T021,kept,TRUE,TRUE,validation,validation+category_fallback,critical,critical,False,other,,,Invalid category 'critical'. Review the keyword fallback 'other'.
+T022,unflagged,FALSE,FALSE,none,none,other,normal,False,,,,No change.
+T023,unflagged,FALSE,FALSE,none,none,technical_fault,critical,False,,,,No change.
+T024,unflagged,FALSE,FALSE,none,none,other,normal,False,,,,No change.

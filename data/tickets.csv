@@ -1,0 +1,25 @@
+ticket_id,channel,subject,body,requester_name,account_ref
+T001,email,URGENT!!! Account locked - fix NOW,"URGENT!!! I am locked out of my account and cannot work, fix this RIGHT NOW, this is an emergency!!!",R. Alvarez,
+T002,email,Quick note,"Hi, no rush at all on this. Just noting that our whole team's dashboard and the status page have been unreachable since this morning. Whenever you get a chance, could someone take a look? Thanks so much.",M. Chen,ACCT-2041
+T003,chat,Password reset,"Hello, how do I reset my password? I looked in settings but could not find it.",J. Park,ACCT-1180
+T004,email,Copy of last invoice,"Could you send me a copy of the invoice for November? Our accountant needs it for the books.",S. Novak,ACCT-0932
+T005,email,Payments failing for all customers,"Since 09:12 none of our customers can check out. Every payment attempt returns a 500 error. This affects all customers and all orders.",D. Osei,ACCT-3310
+T006,email,Feature idea: dark mode,"It would be great if the dashboard had a dark mode. Not urgent at all, just a suggestion from our team.",L. Fontaine,ACCT-2214
+T007,chat,Exporting data,"How can I export my project data to CSV? Is there a button for that somewhere?",A. Rahman,ACCT-1477
+T008,email,Upgrade pricing,"We are thinking of moving from the Team plan to the Business plan next quarter. What would the price difference be for 40 seats?",K. Weber,ACCT-1755
+T009,email,SSO login error (one user),"One of our staff gets error SAML-207 every time she tries to sign in with SSO. Others are fine. She has been unable to log in since yesterday.",P. Lindqvist,ACCT-2860
+T010,email,Data deletion request,"Under GDPR we request deletion of all personal data for customer record C-88112. Our compliance deadline is in 10 days, please confirm once done.",Data Protection Office,ACCT-0501
+T011,chat,App slow,"The app feels slow lately. Pages take a while to load. Not sure what else to say.",T. Nguyen,
+T012,email,Charged twice,"I was charged twice for my subscription this month (two identical charges on the same day). Please refund the duplicate charge.",B. Kowalski,ACCT-1998
+T013,email,API key may be compromised,"We found one of our API keys in a public repository. We revoked it, but we need you to check for any usage from unknown IPs in the last 48 hours. This is urgent.",Security Team,ACCT-3102
+T014,chat,Change account email,"I need to change the email address on my account to a new work address. How do I do that?",H. Sato,ACCT-1231
+T015,email,Webhooks stopped,"Our webhook endpoint has not received any delivery since yesterday afternoon. The integration is silent, no errors on our side, and orders are piling up unprocessed.",Integration Team,ACCT-2744
+T016,email,Renewal question - no rush,"No rush at all: our contract renews in March and I just want to confirm the renewal terms when someone has a moment.",Procurement,ACCT-0618
+T017,chat,,"It doesn't work.",Unknown,
+T018,email,Production database connection errors,"Our production instance is throwing database connection errors since 14:03 and users are seeing failed requests. We need this looked at immediately.",Ops Team,ACCT-3390
+T019,email,Onboarding training,"We have 6 new starters next month. Do you offer an onboarding training session, and how long does it take?",HR Coordinator,ACCT-2087
+T020,chat,Refund please,"I am really annoyed, the export I paid for came out with the wrong columns. I want a refund for this month.",F. Marchetti,ACCT-1560
+T021,email,URGENT urgent urgent,"URGENT: please unsubscribe me from the monthly newsletter. I keep getting it at this address.",Newsletter Reader,ACCT-0007
+T022,email,Maintenance window,"I saw a notice about a maintenance window next Sunday. Will the API stay available during it? We plan deployments around it.",Dev Lead,ACCT-2433
+T023,email,2FA codes not arriving,"Several of our staff are not receiving their two-factor authentication codes today, so they cannot sign in. It started this morning and is affecting at least 5 people.",IT Admin,ACCT-2951
+T024,chat,Thank you,"Just wanted to say thanks - the new reporting page is exactly what we needed. Great work!",Operations Manager,ACCT-1819

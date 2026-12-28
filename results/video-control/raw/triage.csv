@@ -1,0 +1,25 @@
+ticket_id,category,urgency,action,needs_review,review_reason
+T001,account_access,critical,Escalate to on-call account team immediately and freeze/lock the affected account; verify access before releasing.,True,"Account_ref is empty, so key account information is missing; cannot determine scope or holder."
+T002,outage,high,Investigate and restore the unreachable dashboard/status page service; confirm availability to users.,False,No missing info; impact clearly described as a service-down condition.
+T003,how_to,normal,"Guide the user through password reset steps: locate settings, run the reset flow, verify after.",False,Clear request; no missing key information.
+T004,billing,normal,Request a copy of the November invoice for the accountant's books.,False,Clear request; no missing key information.
+T005,technical_fault,high,Escalate to payment/order team; root-cause the 500 error and fix all customer checkout paths.,False,"Clear impact described (all customers, every attempt returns 500)."
+T006,feature_request,normal,Propose a dark mode feature to the team for review.,False,Trivial suggestion; no missing information.
+T007,how_to,normal,Guide the user through exporting their project data to CSV using the available button.,False,Clear request; no missing key information.
+T008,other,low,Gather pricing details and confirm the plan change for 40 seats.,False,Simple business decision; no missing information.
+T009,technical_fault,high,Investigate the SAML-207 login failure for the affected staff; resolve until they can sign in.,False,Clear impact: one staff member cannot log in every time.
+T010,data_request,normal,Confirm GDPR deletion of customer record C-88112 once compliance is complete.,False,Request with a defined deadline; no missing key information.
+T011,technical_fault,normal,Investigate the app's slow performance and identify what is causing page load delays.,True,"Account_ref is empty, so key account/context information is missing."
+T012,billing,high,Process a refund for the duplicate charge on the same day.,False,Clear request; no missing key information.
+T013,account_access,critical,Verify API usage from unknown IPs in the last 48 hours and revoke any compromised keys.,False,"Clear impact: API key compromised, needs verification."
+T014,account_access,normal,Guide the user through changing their email address to a new work address.,False,Clear request; no missing key information.
+T015,outage,high,Investigate the silent webhook endpoint; restore delivery and confirm orders are processed.,False,"Impact clearly described (endpoint not receiving delivery, orders piling up)."
+T016,other,low,Confirm renewal terms for the March contract and schedule when ready.,False,Simple confirmation request; no missing information.
+T017,other,low,Request clarification on what is not working; clarify the issue before acting.,True,"Subject and body are empty/unknown, so the ticket cannot be determined without context."
+T018,outage,critical,Escalate to Ops Team immediately for production database connection errors and user-failed requests.,False,"Clear impact: production instance failing since 14:03, users seeing failures."
+T019,how_to,normal,Answer the onboarding training question: session options and duration.,False,Clear request; no missing key information.
+T020,billing,high,Process a refund for the wrong export that was paid.,False,Clear request; no missing key information.
+T021,account_access,critical,Process the newsletter unsubscribe and verify the address is correct.,False,Urgent (URGENT) request; no missing key information.
+T022,technical_fault,normal,Confirm the API stays available during the maintenance window and plan deployments around it.,False,"Scheduled maintenance; impact described, no missing info."
+T023,account_access,high,Verify 2FA codes and distribute them to staff who cannot sign in; fix at least 5 people.,False,"Impact clearly described (multiple staff, started this morning)."
+T024,other,low,Acknowledge and thank the Operations Manager for the new reporting page.,False,Positive/thanks note; no missing information.

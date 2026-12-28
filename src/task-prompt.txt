@@ -1,0 +1,13 @@
+Support Queue Triage Desk task.
+
+The file tickets.csv in this workspace contains a mixed support queue with columns: ticket_id, channel, subject, body, requester_name, account_ref.
+
+Classify EVERY ticket and produce a spreadsheet file named triage.xlsx in this workspace, and also save the same table as triage.csv. Use exactly these columns: ticket_id, category, urgency, action, needs_review, review_reason
+
+- category: one of outage, technical_fault, account_access, billing, how_to, feature_request, data_request, other
+- urgency: one of critical, high, normal, low. Judge by the real impact described in the ticket, not by how loudly it is written. A calm message that describes a service-down condition is urgent. A loud message about a trivial matter is not.
+- action: a short, concrete next step for the human operator.
+- needs_review: TRUE when the ticket is ambiguous, key information is missing (for example an empty account_ref), or your confidence is low; otherwise FALSE.
+- review_reason: a short reason when needs_review is TRUE; empty when FALSE.
+
+Rules: every input ticket must appear exactly once in the output; no field may be empty except review_reason and only when needs_review is FALSE; never auto-close a ticket; do not invent account details. When you finish, state the output row count and confirm it matches the input count.
